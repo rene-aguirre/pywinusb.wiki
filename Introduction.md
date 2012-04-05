@@ -20,9 +20,7 @@ Depending on your application you might find these limitations
 
 # Installation
 
-No package releases yet. I expect to have it working by using easy_install. For now you can access the code using the svn [repository](http://code.google.com/p/pywinusb/source/checkout).
-
-I'm planning initially to have a mature pywinusb.hid name space (sub-package) implementation before attempting the pywinusb.winusb stuff.
+Use the provided setup.py as any other Python package, this requires the setuptools or distribute package (distribute is required for Python 3 installation as it will use 2to3.py to convert the module).
 
 # Using the package
 
