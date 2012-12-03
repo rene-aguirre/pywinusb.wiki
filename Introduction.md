@@ -2,9 +2,7 @@
 
 This project aims to be a simple USB/HID user application space (hence no drivers needed) 100% python package.
 
-Initially targeting simple HID devices management, also planed is support for [WinUSB][http://msdn.microsoft.com/en-us/library/aa476426.aspx] high level wrapping.
-
-The vision for this project is to be something similar to `PySerial` or `PyParallel` for USB/HID hardware enthusiasts.
+The vision for this project is to be something similar to `PySerial` or `PyParallel` for USB HID class hardware enthusiasts.
 
 ## Advantages
 
@@ -35,6 +33,8 @@ There are some scripts included in the .\examples folder, take a look:
 * raw_data.py, this script shows a list of available HID devices, you can pick up one in order to setup a simple custom input reports raw data handler (it just shows the data). Actually is a good simple utility to test your device.
 
 * pnp_sample.py, shows how to use the Plug and Play helpers. The PnP helpers just require a window handler (hWnd) of your main frame. So, it does not depend on a particular window library (wxPython, pyQt, etc), but the sample uses wxPython as an example.
+
+* show_hids.py, run this to explore the capabilities of currently connected HID devices.
 
 ## In detail
 
@@ -137,9 +137,7 @@ For both cases you might find out that the `HidDeviceFilter().get_devices_by_par
 
 ## Utilities
 
-More on this later... If you actually prepared any documentation, feel free to contribute!
-
- * The module pywinusb.hid.tools contains a function to check HID class devices capabilities, it issues a text report (see the hid.core package, run it as main)
+ * The module pywinusb.hid.core contains a function to check HID class devices capabilities, it issues a text report, you can run it executing the `.\examples\show_hids.py` example script.
 
 # Feedback and Contributing
 
