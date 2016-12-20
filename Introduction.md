@@ -92,7 +92,7 @@ For both cases you might find out that the `HidDeviceFilter().get_devices_by_par
             print "\t%s" % repr(item)
 ```
 
- * Once you decide you have something usefull to do with your HID items, you have to call `HidDevice.open()` to start a data reading thread and be ready to send output reports, if you find out that afte opening your device you get flooded with un-expected data, or just want to send output or feature reports, use the output_only = True parameter.
+ * Once you decide you have something usefull to do with your HID items, you have to call `HidDevice.open()` to start a data reading thread and be ready to send output reports, if you find out that after opening your device you get flooded with un-expected data, or just want to send output or feature reports, use the output_only = True parameter.
 
 ```python
     # let's supposed we already have a HidDevice instance, open it and print the vendor_name string
