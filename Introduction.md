@@ -85,8 +85,8 @@ For both cases you might find out that the `HidDeviceFilter().get_devices_by_par
 
 ```python
     # example, handle the HidDeviceFilter().get_devices() result grouping items by parent ID
-    all_hids = HidDeviceFilter().get_devices_by_parent()
-    for parent, hid_items in al_hids.items():
+    all_hids = hid.HidDeviceFilter().get_devices_by_parent()
+    for parent, hid_items in all_hids.items():
         print "Hid devices having hardware (instance) parent id = %d:" % parent
         for item in hid_items:
             print "\t%s" % repr(item)
