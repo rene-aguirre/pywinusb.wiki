@@ -20,6 +20,11 @@ Depending on your application you might find these limitations
 
 Use the provided setup.py as any other Python package, this requires the setuptools or distribute package (distribute is required for Python 3 installation as it will use 2to3.py to convert the module).
 
+You may also use **pip install commands:**  
+*For Python 2:* `pip install pywinusb`, or `py -2 -m pip install pywinusb`  
+*For Python 3:* `py -3 -m pip install pywinusb`  
+(More on pip installation instructions here: https://docs.python.org/3/installing/)  
+
 # Using the package
 
 ## Examples
