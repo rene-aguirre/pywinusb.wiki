@@ -14,7 +14,8 @@ The vision for this project is to be something similar to `PySerial` or `PyParal
 
 Depending on your application you might find these limitations
 
-* Windows only (so far...)
+* Windows only
+* Bound to HID API application limitations, like access to input and game devices.
 
 # Installation
 
